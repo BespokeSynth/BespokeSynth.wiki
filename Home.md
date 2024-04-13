@@ -1,4 +1,4 @@
-# [Community-built wiki](https://github.com/BespokeSynth/BespokeSynthDocs/wiki) for [Bespoke Synth](https://www.bespokesynth.com/)
+# [Community-built wiki](https://github.com/BespokeSynth/BespokeSynth/wiki) for [Bespoke Synth](https://www.bespokesynth.com/)
 
 ### [Official Documentation](https://www.bespokesynth.com/docs)
 
